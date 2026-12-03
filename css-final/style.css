@@ -1,0 +1,156 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  color: #1a1a1a;
+  background-color: #f4f7fb;
+  margin: 0;
+}
+
+/* Skip link: hidden off-screen until it has focus */
+.skip {
+  position: absolute;
+  top: -80px;
+  left: 10px;
+  z-index: 10;
+  background-color: #ffffff;
+  color: #0b2545;
+  padding: 10px 16px;
+  border: 3px solid #0b2545;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.skip:focus {
+  top: 10px;
+}
+
+header {
+  background-color: #dbe9f7;
+  padding: 10px 20px 20px;
+}
+
+/* Navigation: flex plus several decorative properties */
+nav {
+  background-color: #0b2545;
+  border-radius: 10px;
+  padding: 8px;
+  margin-bottom: 10px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: block;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 22px;
+  border-radius: 8px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+nav a:hover,
+nav a:focus {
+  background-color: #ffd54a;
+  color: #0b2545;
+}
+
+h1 {
+  text-align: center;
+  color: #0b2545;
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+p {
+  line-height: 1.6;
+}
+
+.intro {
+  text-align: center;
+}
+
+/* Box model on every image: border, padding, border-radius */
+img {
+  border: 4px solid #0b2545;
+  padding: 6px;
+  border-radius: 12px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  max-width: 100%;
+  height: auto;
+}
+
+.hero {
+  text-align: center;
+}
+
+/* Grid: three columns */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.grid img {
+  width: 100%;
+}
+
+/* Flex: wrapping row */
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.flex img {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+}
+
+/* Hover effect on images */
+img {
+  transition: transform 0.3s;
+}
+
+img:hover {
+  transform: scale(1.05);
+}
+
+/* nth-child: a different border-radius for each flex image */
+.flex img:nth-child(1) { border-radius: 0; }
+.flex img:nth-child(2) { border-radius: 12px; }
+.flex img:nth-child(3) { border-radius: 30px; }
+.flex img:nth-child(4) { border-radius: 50%; }
+.flex img:nth-child(5) { border-radius: 40px 0 40px 0; }
+
+footer {
+  background-color: #0b2545;
+  color: #ffffff;
+  padding: 10px 20px;
+  text-align: center;
+}
+
+footer a {
+  color: #ffffff;
+}
+
+@media (max-width: 700px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
